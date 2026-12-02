@@ -10,21 +10,21 @@ class Ramiz < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/agensfield/ramiz/releases/download/v1.0.4/ramiz_1.0.4_darwin_arm64.tar.gz"
-      sha256 "e01c72873e73253ae14bb23274cbed5a116bb592dbc0910dd62c9aee150852f7"
+      url "https://github.com/agensfield/ramiz/releases/download/v1.0.5/ramiz_1.0.5_darwin_arm64.tar.gz"
+      sha256 "d104d13c178fe4e9fe896d57e39f0c96220687783073898b393d44b3b9fba0dc"
     else
-      url "https://github.com/agensfield/ramiz/releases/download/v1.0.4/ramiz_1.0.4_darwin_amd64.tar.gz"
-      sha256 "4637935160b81a564b5a9ddacdeaf2e0a694b32016ae2ef997f1772569ffce50"
+      url "https://github.com/agensfield/ramiz/releases/download/v1.0.5/ramiz_1.0.5_darwin_amd64.tar.gz"
+      sha256 "f3635321c196253618af8422160124bb25493994ea0fb704ff6b6dcff7b9612b"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/agensfield/ramiz/releases/download/v1.0.4/ramiz_1.0.4_linux_arm64.tar.gz"
-      sha256 "a5b68a185aef927e7a4d21cc137eb0fa41d33fa07520bf1c8e5eeb72dfa5e88d"
+      url "https://github.com/agensfield/ramiz/releases/download/v1.0.5/ramiz_1.0.5_linux_arm64.tar.gz"
+      sha256 "e5613e33dfb683b9c9189cc90fe35b9486ec0b4f49db5e64089c7621c37d9ba5"
     else
-      url "https://github.com/agensfield/ramiz/releases/download/v1.0.4/ramiz_1.0.4_linux_amd64.tar.gz"
-      sha256 "afba5392242375e2ca503c8206126f552374e2531534f1b5547152f68232cf4a"
+      url "https://github.com/agensfield/ramiz/releases/download/v1.0.5/ramiz_1.0.5_linux_amd64.tar.gz"
+      sha256 "abc5358485d6c4a973451be2f17842f71b7a8c0ee038cab7874d81c74632c976"
     end
   end
 
