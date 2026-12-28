@@ -8,21 +8,21 @@ class Mektup < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/agensfield/mektup/releases/download/v1.0.22/mektup_1.0.22_darwin_arm64.tar.gz"
-      sha256 "b5143b170053ea30ed88ed7a0eb0f182fb7deaa5b6edecc4b4c980c05f33207d"
+      url "https://github.com/agensfield/mektup/releases/download/v1.0.23/mektup_1.0.23_darwin_arm64.tar.gz"
+      sha256 "4787bb67b9e181a8a67886287f1847e9acc1c999a89be8c7bb6daeb34ca0c20e"
     else
-      url "https://github.com/agensfield/mektup/releases/download/v1.0.22/mektup_1.0.22_darwin_amd64.tar.gz"
-      sha256 "a1b70dee07f06f2e156a1dc2816b3459ab2984df7504de7ec690e293f13e308b"
+      url "https://github.com/agensfield/mektup/releases/download/v1.0.23/mektup_1.0.23_darwin_amd64.tar.gz"
+      sha256 "b4fa45a353a7c9e9b3200da9f056778487e98a98ede125f1453e0a79f1898938"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/agensfield/mektup/releases/download/v1.0.22/mektup_1.0.22_linux_arm64.tar.gz"
-      sha256 "a28652de8a3e370adc94aaee3b356567a54efd145aee23339774f890d17dbd11"
+      url "https://github.com/agensfield/mektup/releases/download/v1.0.23/mektup_1.0.23_linux_arm64.tar.gz"
+      sha256 "2f34d4f11336c0d8b3178161e941ef9637d4ded9b65ca62c0f7149c7be762b2e"
     else
-      url "https://github.com/agensfield/mektup/releases/download/v1.0.22/mektup_1.0.22_linux_amd64.tar.gz"
-      sha256 "27127a216b01f9ffef91c94a128a20a9ca9dfb6913c78e1d43248a344c6570f7"
+      url "https://github.com/agensfield/mektup/releases/download/v1.0.23/mektup_1.0.23_linux_amd64.tar.gz"
+      sha256 "ce48d8627edf22b27f0f85bebe5a88a29f414258b68a0047e0e5cea32905b01e"
     end
   end
 
@@ -31,7 +31,7 @@ class Mektup < Formula
   end
 
   test do
-    assert_match '"version":"1.0.22"', shell_output("#{bin}/mektup version --json")
+    assert_match '"version":"1.0.23"', shell_output("#{bin}/mektup version --json")
     assert_match "Usage: mektup", shell_output("#{bin}/mektup --help")
   end
 end
